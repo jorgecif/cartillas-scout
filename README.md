@@ -16,6 +16,7 @@ Versión web de las cinco cartillas de progresión personal de la Asociación Sc
 
 ## Qué se puede hacer
 
+- **Abrir la cartilla original en PDF**, tal como fue diseñada para imprimir, desde la página de inicio, la portada o el índice de cada cartilla.
 - **Leer** todo el contenido de la cartilla, con índice, buscador y lectura en voz alta.
 - **Escribir** en los mismos espacios que trae la cartilla impresa. Se guarda solo.
 - **Dibujar o poner una foto** donde la cartilla pide dibujar, pegar o colorear.
@@ -48,6 +49,7 @@ manada/index.html     Mi Diario de Caza
 tropa/index.html      Diario de Exploración
 comunidad/index.html  Cartografía Nómada
 clan/index.html       PARCE
+originales/           Las cinco cartillas originales en PDF
 ```
 
 Cada cartilla es un único archivo HTML que incluye su contenido, estilos y código. Las tipografías se cargan desde Google Fonts; sin conexión, la página usa las del dispositivo.
